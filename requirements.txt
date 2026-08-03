@@ -19,3 +19,4 @@ langchainhub
 langsmith
 ddgs
 langchain_nvidia_ai_endpoints
+getenv

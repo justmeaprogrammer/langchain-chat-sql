@@ -1,0 +1,176 @@
+{
+  "summary": {
+    "model": "llama-3.3-70b-versatile",
+    "timestamp": "2026-08-04T04:30:15",
+    "num_questions": 14,
+    "num_runs": 14,
+    "success_rate_pct": 100.0,
+    "latency_sec": {
+      "mean": 20.946,
+      "median": 24.297,
+      "min": 2.97,
+      "max": 30.105,
+      "stdev": 8.309
+    },
+    "total_tokens": {
+      "mean": 4998.1,
+      "sum": 69974
+    }
+  },
+  "results": [
+    {
+      "question": "display all records",
+      "success": true,
+      "error": null,
+      "answer": "There are 4 records in the STUDENT table: \n1. NAME: krish, CLASS: Data Science, SECTION: A, MARKS: 90\n2. NAME: Gaurav, CLASS: Data Science, SECTION: A, MARKS: 99\n3. NAME: Om, CLASS: Data Science, SECTION: B, MARKS: 92\n4. NAME: Muthe, CLASS: IT, SECTION: C, MARKS: 65",
+      "latency_sec": 5.029,
+      "llm_calls": 6,
+      "prompt_tokens": 3976,
+      "completion_tokens": 1541,
+      "total_tokens": 5517
+    },
+    {
+      "question": "how many students are there",
+      "success": true,
+      "error": null,
+      "answer": "There are 4 students.",
+      "latency_sec": 2.97,
+      "llm_calls": 6,
+      "prompt_tokens": 3895,
+      "completion_tokens": 720,
+      "total_tokens": 4615
+    },
+    {
+      "question": "list all student names",
+      "success": true,
+      "error": null,
+      "answer": "['krish', 'Gaurav', 'Om', 'Muthe']",
+      "latency_sec": 10.752,
+      "llm_calls": 6,
+      "prompt_tokens": 3916,
+      "completion_tokens": 949,
+      "total_tokens": 4865
+    },
+    {
+      "question": "which students are in section A",
+      "success": true,
+      "error": null,
+      "answer": "The students in section A are krish and Gaurav.",
+      "latency_sec": 24.884,
+      "llm_calls": 6,
+      "prompt_tokens": 3999,
+      "completion_tokens": 960,
+      "total_tokens": 4959
+    },
+    {
+      "question": "show students with marks above 90",
+      "success": true,
+      "error": null,
+      "answer": "The students with marks above 90 are Gaurav with 99 marks and Om with 92 marks.",
+      "latency_sec": 24.268,
+      "llm_calls": 6,
+      "prompt_tokens": 3936,
+      "completion_tokens": 989,
+      "total_tokens": 4925
+    },
+    {
+      "question": "who scored the highest marks",
+      "success": true,
+      "error": null,
+      "answer": "Gaurav scored the highest marks, with 99 marks.",
+      "latency_sec": 23.04,
+      "llm_calls": 6,
+      "prompt_tokens": 4040,
+      "completion_tokens": 615,
+      "total_tokens": 4655
+    },
+    {
+      "question": "who scored the lowest marks",
+      "success": true,
+      "error": null,
+      "answer": "Muthe scored the lowest marks, which is 65.",
+      "latency_sec": 25.395,
+      "llm_calls": 6,
+      "prompt_tokens": 4014,
+      "completion_tokens": 1046,
+      "total_tokens": 5060
+    },
+    {
+      "question": "what is the average marks in section A",
+      "success": true,
+      "error": null,
+      "answer": "The average marks in section A is 94.5",
+      "latency_sec": 23.654,
+      "llm_calls": 6,
+      "prompt_tokens": 3923,
+      "completion_tokens": 800,
+      "total_tokens": 4723
+    },
+    {
+      "question": "what is the average marks in section B",
+      "success": true,
+      "error": null,
+      "answer": "The average marks in section B is 92.0",
+      "latency_sec": 24.576,
+      "llm_calls": 6,
+      "prompt_tokens": 4053,
+      "completion_tokens": 815,
+      "total_tokens": 4868
+    },
+    {
+      "question": "what is the total marks of all students combined",
+      "success": true,
+      "error": null,
+      "answer": "281",
+      "latency_sec": 22.602,
+      "llm_calls": 6,
+      "prompt_tokens": 3993,
+      "completion_tokens": 760,
+      "total_tokens": 4753
+    },
+    {
+      "question": "how many students are in each section",
+      "success": true,
+      "error": null,
+      "answer": "There are 2 students in section A, 1 student in section B, and 1 student in section C.",
+      "latency_sec": 25.455,
+      "llm_calls": 6,
+      "prompt_tokens": 3960,
+      "completion_tokens": 930,
+      "total_tokens": 4890
+    },
+    {
+      "question": "who are the top scorers",
+      "success": true,
+      "error": null,
+      "answer": "The top scorers are Gaurav with 99 marks, Om with 92 marks, and krish with 90 marks.",
+      "latency_sec": 26.184,
+      "llm_calls": 6,
+      "prompt_tokens": 3966,
+      "completion_tokens": 1195,
+      "total_tokens": 5161
+    },
+    {
+      "question": "compare average marks between section A and section B",
+      "success": true,
+      "error": null,
+      "answer": "The average marks for section A is 94.5 and for section B is 92.0. Section A has a higher average mark than section B.",
+      "latency_sec": 30.105,
+      "llm_calls": 8,
+      "prompt_tokens": 5222,
+      "completion_tokens": 878,
+      "total_tokens": 6100
+    },
+    {
+      "question": "is there any student named Om, what are his marks",
+      "success": true,
+      "error": null,
+      "answer": "Yes, there is a student named Om and his marks are 92.",
+      "latency_sec": 24.327,
+      "llm_calls": 6,
+      "prompt_tokens": 4020,
+      "completion_tokens": 863,
+      "total_tokens": 4883
+    }
+  ]
+}
